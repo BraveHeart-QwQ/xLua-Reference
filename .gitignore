@@ -1,35 +1,111 @@
-.vs
-/Library
-/ProjectSettings
-/Temp
-/Assets/XLua/Gen
-/Assets/XLua/Gen.meta
-Assets/StreamingAssets.meta
-Assets/StreamingAssets/
+Assets/XLua/Gen
+Assets/XLua/Gen.meta
 Assets/xLuaTest.meta
 Assets/xLuaTest/
-/*.csproj
-/*.sln
-/build/build*
 UnityVS
-/Assets/UnityVS.meta
-.DS_Store
-*.o
-/build/*/*.a
+Assets/UnityVS.meta
 luajit
 buildvm
 minilua
 libluajit.so
 lj_vm.S
-build/luajit-2.1.0b2/src/host/buildvm_arch.h
-build/luajit-2.1.0b2/src/jit/vmdef.lua
-build/luajit-2.1.0b2/src/lj_bcdef.h
-build/luajit-2.1.0b2/src/lj_ffdef.h
-build/luajit-2.1.0b2/src/lj_folddef.h
-build/luajit-2.1.0b2/src/lj_libdef.h
-build/luajit-2.1.0b2/src/lj_recdef.h
-build/luajit-2.1.0b2/src/lua51.lib
-build/luajit-2.1.0b2/src/luajit.exe
-build/luajit-2.1.0b2/src/luajit.exp
-build/luajit-2.1.0b2/src/luajit.lib
 
+#====-------------- Unity Folders --------------====#
+.utmp/
+[Aa]ssets/[Aa]ssetStoreTools*/
+[Aa]ssets/Plugins/PlasticSCM*/
+[Ll]ibrary/
+[Tt]emp/
+[Bb]in/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Uu]ser[Ss]ettings/
+[Mm]emoryCaptures/
+[Ll]ogs/
+[Pp]ackages/*
+![Pp]ackages/manifest.json
+![Pp]ackages/packages-lock.json
+[Rr]ecordings/
+
+#====-------------- IDE --------------====#
+.vs/
+# .vscode/
+.gradle/
+ExportedObj/
+.consulo/
+
+# Jetbrains
+[Aa]ssets/Plugins/Editor/JetBrains*
+# Jetbrains Rider personal-layer settings
+*.DotSettings.user
+
+#====-------------- Unity Files --------------====#
+*.private
+*.private.meta
+*.log
+
+# Unity auto generated files
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+
+# Addressables
+ServerData
+[Aa]ssets/StreamingAssets/aa*
+[Aa]ssets/StreamingAssets/aa.meta
+[Aa]ssets/Addressables_Temp*
+[Aa]ssets/AddressableAssetsData/link.xml*
+[Aa]ssets/AddressableAssetsData/*/*.bin*
+[Aa]ssets/AddressableAssetsData/OSX/addressables_content_state.bin
+
+# Visual Scripting auto-generated files
+[Aa]ssets/Unity.VisualScripting.Generated/VisualScripting.Flow/UnitOptions.db
+[Aa]ssets/Unity.VisualScripting.Generated/VisualScripting.Flow/UnitOptions.db.meta
+[Aa]ssets/Unity.VisualScripting.Generated/VisualScripting.Core/Property Providers
+[Aa]ssets/Unity.VisualScripting.Generated/VisualScripting.Core/Property Providers.meta
+
+# Auto-generated scenes by play mode tests
+[Aa]ssets/[Ii]nit[Tt]est[Ss]cene*.unity*
+
+#====-------------- Builds --------------====#
+*.apk
+*.aab
+*.unitypackage
+*.unitypackage.meta
+*.app
+
+#====-------------- Others --------------====#
+
+# Unity generated file on crash reports
+sysinfo.txt
+# Mono auto generated files
+mono_crash.*
+# Crashlytics generated file
+crashlytics-build.properties
+# TestRunner generated files
+InitTestScene*.unity*
+
+.collabignore
+
+.DS_Store*
+Thumbs.db
+Desktop.ini
+
+# blender
+*.blend1
+*.blend1.meta
